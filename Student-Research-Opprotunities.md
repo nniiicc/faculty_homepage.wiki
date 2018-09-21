@@ -3,7 +3,7 @@ Below are a list of research projects and ideas that iSchool students can work o
 
 **Literature Reviews**
 - [[Sci-Hack literature]] 
-- Why do digital badges succeed, or fail? - Badges are often used a social signalling of skill attainment, expertise, or incentivization for pro-social behavior. But, these efforts often fail to produce their intended outcomes. In what settings do badges succeed, and where do they fail? And, more importantly - why? 
+- [[Why do digital badges succeed, or fail?|Badges]]
 - The evolution and failure of Open-Source Hardware initiatives - Why do so many OSH projects fail? Where might they succeed in the future? How might certain domains or industries leverage open-source hardware development to decouple their dependence on corporate hardware research and development? How can we better support OSH projects so that they improve their chances of succeeding? 
 - Systematic Review of Technological Mediation in Civic Engagement - Civic tech has had lots of financial and human capital investment over the last five years. Many of these projects are succeeding in connecting individuals to their governments in direct and traceable ways. One of the open questions for many of these projects is how, and to what extent do civic tech applications result in long-term civic engagement. This study would review existing project reports, and attempt to both evaluate and explain their successes.  
 
