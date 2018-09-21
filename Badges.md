@@ -3,5 +3,5 @@ This literature review will look at the success and failure of digital badges. I
 
 To begin, start by reviewing existing digital badging programs - Like Mozilla's Open Badging standard. 
 
-Next, see the existing criticism of these programs in a [Wikipedia article](https://en.wikipedia.org/wiki/Digital_badge#Criticism) 
+Next, see existing criticism of these programs in this [Wikipedia article](https://en.wikipedia.org/wiki/Digital_badge#Criticism) 
 
