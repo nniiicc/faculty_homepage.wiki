@@ -1,1 +1,4 @@
-Welcome to the faculty_homepage wiki!
+---
+Title: Wiki homepage stub
+Date: 09.30.2018
+---
