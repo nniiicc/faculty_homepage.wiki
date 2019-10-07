@@ -17,7 +17,7 @@ Below are a list of research projects and ideas that iSchool students can work o
 
 
 **Literature Reviews**
-- [[Sci-Hack literature]] (see link for longer description of this project)  
+
 - **Open-Source Hardware**: Why do so many OSH projects fail? Where might they succeed in the future? How might certain domains or industries leverage open-source hardware development to decouple their dependence on corporate hardware research and development? How can we better support OSH projects so that they improve their chances of succeeding? These are some of the basic questions that have not been asked or answered in the domain of Open Source Hardware development. OSH is of increasing importance to research and development activities in both industry and academia - and this sector will only grow. Working on this project would require creating a literature review protocol, collecting and analyzing literature findings, and developing a paper for publication. 
 - **Systematic Review of Technological Mediation in Civic Engagement** - Civic tech has had lots of financial and human capital investment over the last five years. Many of these projects are succeeding in connecting individuals to their governments in direct and traceable ways. One of the open questions for many of these projects is how, and to what extent do civic tech applications result in long-term civic engagement. This study would review existing project reports, and attempt to both evaluate and explain their successes. I have an existing dataset for publications that have reported the results of a civic tech application's deployment. The tasks involved in working on this project would include reading and coding these publications, and synthesizing the results for a publication. 
 
