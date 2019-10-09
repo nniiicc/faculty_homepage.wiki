@@ -1,20 +1,6 @@
 ## Student Research Opportunities
 
-Below are a list of research projects and ideas that iSchool students can work on. Please see the directions at the bottom of this list for how to get started. 
-
-**If you are interested in working one of these projects follow these steps:** 
-
-1. If you don't already have one, create a [Github account](https://github.com/join)
-2. Create an [issue](https://github.com/nniiicc/faculty_homepage/issues/new) in this repository (if you click that link a new issue template will pop up)
-3. Title the issue with a name from the above list. Then describe the following:
-- Why you are interested in this research project (e.g. Do you have experience with this topic? Does it sound cool and you just want to find out more? etc.) 
-- Spend 5 minutes googling some of the keywords. What did you find? What ideas or questions does this spark for you in working on this research project?
-- What is your availability for working on this research? (e.g. I can devote 5-10 hours per week for the next two quarters)
-- Suggest a time to meet with me in the next seven days to discuss, and leave an email where I contact you. 
-4. Attach the label `Interest in Collaboration` to the issue and hit submit. Note - you can also choose `Capstone` or `Independent Study` if you want to pursue research as part of your coursework at the iSchool. 
-5. I'll follow up with you to schedule a time to meet. 
-6. That's it! 
-
+Below are a list of research projects for iSchool students to work on. If you are interested in any of these projects, please see the directions at the bottom of this list for how to get started. 
 
 **Literature Reviews**
 
@@ -53,4 +39,19 @@ Below are a list of research projects and ideas that iSchool students can work o
 - Skill sharing via Office Hours - What motivates individuals to give their time away (via [OpenOfficeHours](https://officehours.io/)? Do users actually find the advice helpful? How can we seed weak-tie connections to improve upon existing skill sharing platforms?  
 
 - [Activity Pub](https://www.w3.org/TR/activitypub/)  - How protocol development mirrors collusion in web-standards organizations. This is a longitudinal research project that looks at the structure of collaboration in developing web-standards. Protocol development is volunteer work that is aimed at building community consensus, but the mechanisms used to arrive at a single - winner takes all - standard often appears oligarchic rather than democratic. 
+
+
+**If you are interested in working one of these projects follow these steps:** 
+
+1. If you don't already have one, create a [Github account](https://github.com/join)
+2. Create an [issue](https://github.com/nniiicc/faculty_homepage/issues/new) in this repository (if you click that link a new issue template will pop up)
+3. Title the issue with a name from the above list. Then describe the following:
+- Why you are interested in this research project (e.g. Do you have experience with this topic? Does it sound cool and you just want to find out more? etc.) 
+- Spend 5 minutes googling some of the keywords. What did you find? What ideas or questions does this spark for you in working on this research project?
+- What is your availability for working on this research? (e.g. I can devote 5-10 hours per week for the next two quarters)
+- Suggest a time to meet with me in the next seven days to discuss, and leave an email where I contact you. 
+4. Attach the label `Interest in Collaboration` to the issue and hit submit. Note - you can also choose `Capstone` or `Independent Study` if you want to pursue research as part of your coursework at the iSchool. 
+5. I'll follow up with you to schedule a time to meet. 
+6. That's it! 
+
 
