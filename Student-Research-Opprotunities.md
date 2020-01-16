@@ -2,6 +2,18 @@
 
 Below are a list of research projects for iSchool students to work on. If you are interested in any of these projects, please see the directions at the bottom of this list for how to get started. 
 
+**Additional Data Collection Needed**
+
+- Facebook advertising in WA state
+
+- Issues using open data
+
+- The transfer of open data into research literature
+
+- Survey of Software Publications 
+
+- Library Fines and Fees 
+
 **Literature Reviews**
 
 - **Open-Source Hardware**: Why do so many OSH projects fail? Where might they succeed in the future? How might certain domains or industries leverage open-source hardware development to decouple their dependence on corporate hardware research and development? How can we better support OSH projects so that they improve their chances of succeeding? These are some of the basic questions that have not been asked or answered in the domain of Open Source Hardware development. OSH is of increasing importance to research and development activities in both industry and academia - and this sector will only grow. Working on this project would require creating a literature review protocol, collecting and analyzing literature findings, and developing a paper for publication. 
@@ -24,7 +36,7 @@ Below are a list of research projects for iSchool students to work on. If you ar
 
 **Qualitative Research** 
 
-- Qualitative Comparative Analysis (QCA) Artificial Intelligence (AI) policies by UN members - Start with [this blogpost](https://medium.com/politics-ai/an-overview-of-national-ai-strategies-2a70ec6edfd) about AI in policy, and this description of [QCA](https://en.wikipedia.org/wiki/Qualitative_comparative_analysis)
+- Qualitative Comparative Analysis (QCA) of Artificial Intelligence (AI) policies by UN members - Start with [this blogpost](https://medium.com/politics-ai/an-overview-of-national-ai-strategies-2a70ec6edfd) about AI in policy, and this description of [QCA](https://en.wikipedia.org/wiki/Qualitative_comparative_analysis)
 
 - Institutional Analysis of governance in Mastodon vs Twitter - Does decentralization really solve Twitter's trolling problems? Probably not, but it is worth answering how and in what ways alternative social network platforms propose to solve issues of user privacy, misinformation diffusion, and user harassment. This project would specificaly compare [Mastodon](https://mastodon.social/about) to Twitter, based on a combination of content and policy analysis.  
 
