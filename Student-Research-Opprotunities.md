@@ -58,12 +58,11 @@ Below are a list of research projects for iSchool students to work on. If you ar
 **If you are interested in working one of these projects follow these steps:** 
 
 1. If you don't already have one, create a [Github account](https://github.com/join)
-2. Create an [issue](https://github.com/nniiicc/faculty_homepage/issues/new) in this repository (if you click that link a new issue template will pop up)
+2. Create an [issue](https://github.com/nniiicc/faculty_homepage/issues/new?assignees=nniiicc&labels=Interest+in+Collaboration&template=research-interest.md&title=) in this repository (if you click that link a new issue template will pop up)
 3. Title the issue with a name from the above list. Then describe the following:
 - Why you are interested in this research project (e.g. Do you have experience with this topic? Does it sound cool and you just want to find out more? etc.) 
 - Spend 5 minutes googling some of the keywords. What did you find? What ideas or questions does this spark for you in working on this research project?
 - What is your availability for working on this research? (e.g. I can devote 5-10 hours per week for the next two quarters)
 - Suggest a time to meet with me in the next seven days to discuss, and leave an email where I contact you. 
-4. Attach the label `Interest in Collaboration` to the issue and hit submit. Note - you can also choose `Capstone` or `Independent Study` if you want to pursue research as part of your coursework at the iSchool. 
 5. I'll follow up with you to schedule a time to meet. 
 6. That's it! 
