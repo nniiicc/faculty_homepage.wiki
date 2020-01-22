@@ -4,23 +4,25 @@ Below are a list of research projects for iSchool students to work on. If you ar
 
 **Additional Data Collection Needed**
 
-- Facebook advertising in WA state
+- **Issues using open data**: An update to data collected for this study https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/pra2.2017.14505401172 
 
-- Issues using open data
+- **The transfer of open data into research literature**: An update to data collected https://arxiv.org/abs/1802.03074 
 
-- The transfer of open data into research literature
+- **Survey of Software Journals**: A replication of this study's methods https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/asi.23358 using this list of software journals https://www.software.ac.uk/which-journals-should-i-publish-my-software 
 
-- Survey of Software Publications 
-
-- Library Fines and Fees 
 
 **Literature Reviews**
 
 - **Open-Source Hardware**: Why do so many OSH projects fail? Where might they succeed in the future? How might certain domains or industries leverage open-source hardware development to decouple their dependence on corporate hardware research and development? How can we better support OSH projects so that they improve their chances of succeeding? These are some of the basic questions that have not been asked or answered in the domain of Open Source Hardware development. OSH is of increasing importance to research and development activities in both industry and academia - and this sector will only grow. Working on this project would require creating a literature review protocol, collecting and analyzing literature findings, and developing a paper for publication. 
+
 - **Systematic Review of Technological Mediation in Civic Engagement** - Civic tech has had lots of financial and human capital investment over the last five years. Many of these projects are succeeding in connecting individuals to their governments in direct and traceable ways. One of the open questions for many of these projects is how, and to what extent do civic tech applications result in long-term civic engagement. This study would review existing project reports, and attempt to both evaluate and explain their successes. I have an existing dataset for publications that have reported the results of a civic tech application's deployment. The tasks involved in working on this project would include reading and coding these publications, and synthesizing the results for a publication. 
 
+- **CSCW Systems Research** - I have a historical dataset with systems publications from CSCW over the last 20 years - This would make for an excellent first lit review for anyone interested in systems analysis or CSCW. 
+
 **Systems Development Research** 
-- **Transcription Engine for City Councils in the USA** - Over the last year my research team has been developing a transcription and search platform for city councils around the USA. The next phase of this work is to improve the ability to transform video to time-stamped text transcripts, better identify speakers, and link city council member testimony to outcomes (e.g. Does City Council Rep 2 really vote in the best interest of their district, or do they just speak as if they will?) If you would like to work on this project there is software repository on [Github](https://github.com/CouncilDataProject/cdptools). Please look at some of the open [issues](https://github.com/CouncilDataProject/cdptools/issues) and then get in touch with me. It would help to know your background in software engineering, and your interest in contributing to the project. We have a number of research ideas that are not yet started, but we expect that your contribution would be split between system feature development and research.     
+- **Transcription Engine for City Councils in the USA** - Over the last year my research team has been developing a transcription and search platform for city councils around the USA. The next phase of this work is to improve the ability to transform video to time-stamped text transcripts, better identify speakers, and link city council member testimony to outcomes (e.g. Does City Council Rep 2 really vote in the best interest of their district, or do they just speak as if they will?) If you would like to work on this project there is software repository on [Github](https://github.com/CouncilDataProject/cdptools). Please look at some of the open [issues](https://github.com/CouncilDataProject/cdptools/issues) and then get in touch with me. It would help to know your background in software engineering, and your interest in contributing to the project. We have a number of research ideas that are not yet started, but we expect that your contribution would be split between system feature development and research. 
+
+- **Factorial Vignette Survey** - Our research team is interested in launching a survey based on contextual integrity parameters using the (FVS) method of experimental surveying. Your role in this research would be to help come up with vignettes, and code the initial survey platform. For an overview on this process see: http://www.nicholasproferes.org/creating-a-factorial-vignette-survey-in-qualtrics-using-python/ 
 
 **Exploratory Research** 
 
@@ -65,5 +67,3 @@ Below are a list of research projects for iSchool students to work on. If you ar
 4. Attach the label `Interest in Collaboration` to the issue and hit submit. Note - you can also choose `Capstone` or `Independent Study` if you want to pursue research as part of your coursework at the iSchool. 
 5. I'll follow up with you to schedule a time to meet. 
 6. That's it! 
-
-
